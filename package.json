@@ -22,5 +22,5 @@
     "jimp": "^2.3.0",
     "tsx": "^4.23.15"
   },
-  "packageManager": "pnpm@12.28.0"
+  "packageManager": "pnpm@12.29.0"
 }
